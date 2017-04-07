@@ -24,7 +24,7 @@ Lukas: coole Laser & Neon-Grid-Effekt, Level Progression, Skill tree
 - Skill tree hacker
 - "Skill" tree master
 - Master: Turret-Modus
-  - + Slomo fancy Lasern ausweichen
+  - Slomo fancy Lasern ausweichen
 - Hacker: Ultimates  (--> Gestenerkennung)
   - Gundalf
   - Gatling
