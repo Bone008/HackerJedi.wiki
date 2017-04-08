@@ -2,29 +2,29 @@
 
 ## Rollenverteilung
 
-Jeff
-- Level-Generator  
-Daniel:
-- PrioVR
-- Sounds  
-Oli:
-- Models
-- Gestenerkennung  
-Peter:
-- bessere Non-VR-Steuerung
-- Master GUI
-- Bugfix: Grid pusht Gegner hoch
-- Bugfix: Obstacles nur vor der Plattform platzierbar
-- Bugfix: Obstacles nicht verschiebbar  
-Moritz:
-- Navmeshes
-- neue & verbesserte Enemies
-- Video  
-Lukas:
-- coole Laser
-- Neon-Grid-Effekt
-- Level Progression
-- Skill tree
+- Jeff
+  - Level-Generator  
+- Daniel:
+  - PrioVR
+  - Sounds  
+- Oli:
+  - Models
+  - Gestenerkennung  
+- Peter:
+  - bessere Non-VR-Steuerung
+  - Master GUI
+  - Bugfix: Grid pusht Gegner hoch
+  - Bugfix: Obstacles nur vor der Plattform platzierbar
+  - Bugfix: Obstacles nicht verschiebbar  
+- Moritz:
+  - Navmeshes
+  - neue & verbesserte Enemies
+  - Video  
+- Lukas:
+  - coole Laser
+  - Neon-Grid-Effekt
+  - Level Progression
+  - Skill tree
 
 
 ## Entscheidungen
