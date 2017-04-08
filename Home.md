@@ -1,4 +1,5 @@
-# Hacker Jedi vs Giant Robo Eye
+# Hacker Jedi vs Giant Robo Eye (working title)
+Hacker Jedi with health and energy that uses cyber revolver, grenades, pulse gun, force push, shield, force levitate and choke with ultimates gatling gun, ray cannon, energy discharge and anti gravity field stands on moving platform and fights against enemies like melee grunts, ranged grunts, exploding suicide robots, heavy units, snipers and turrets as well as obstacles like a firewall, a hackable terminal or a fragmenter sawblade placed by the master who is a giant fucking robot eye with a huge laser - it's huge, it's really really great - that influences the game room (do we have a room?) by dragging blocks from the floor and placing enemies using his resources to prevent the hacker jedi from deactivating his core (real title)
 
 ## Rollenverteilung
 
