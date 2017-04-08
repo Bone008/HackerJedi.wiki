@@ -1,3 +1,3 @@
-# Switch Perspectives
-- <kbd>left</kbd> for previous perspective
+# Switch Perspectives (Hacker / Both / Master)
 - <kbd>right</kbd> / <kbd>tab</kbd> for next perspective
+- <kbd>left</kbd> for previous perspective
