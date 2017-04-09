@@ -14,7 +14,7 @@
   - Models
   - Gestenerkennung  
 - Peter:
-  - bessere Non-VR-Steuerung
+  - ~~bessere Non-VR-Steuerung~~
   - Master GUI
   - Bugfix: Grid pusht Gegner hoch
   - Bugfix: Obstacles nur vor der Plattform platzierbar
