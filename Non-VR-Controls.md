@@ -7,3 +7,8 @@ Notice that the cursor is locked and invisible in hacker perspective. To get the
 
 # Hacker
 FPS-like: <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> to move, mouse to look around
+
+## Hands
+- Switch with <kbd>q</kbd> (<kbd>e</kbd>) to left (right) hand
+- Hold <kbd>ctrl</kbd> to move the currently selected hand left/right/up/down
+- Hold <kbd>ctrl</kbd>+<kbd>alt</kbd> to move the currently selected hand left/right/forward/backward
