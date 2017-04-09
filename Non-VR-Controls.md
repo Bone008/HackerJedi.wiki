@@ -11,6 +11,6 @@ Notice that the cursor is locked and invisible in hacker perspective. To get the
 - Left/right click to shoot left/right gun
 
 ## Hands
-- Switch with <kbd>q</kbd> (<kbd>e</kbd>) to left (right) hand
+- Switch with <kbd>q</kbd>/<kbd>e</kbd> to left/right hand
 - Hold <kbd>ctrl</kbd> to move the currently selected hand left/right/up/down (e.g. for force levitate)
 - Hold <kbd>ctrl</kbd>+<kbd>alt</kbd> to move it left/right/forward/backward (e.g. for force push)
