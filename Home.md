@@ -17,7 +17,7 @@
   - ~~bessere Non-VR-Steuerung~~
   - Master GUI
   - Bugfix: Grid pusht Gegner hoch
-  - Bugfix: Obstacles nur vor der Plattform platzierbar
+  - ~~Bugfix: Obstacles nur vor der Plattform platzierbar~~
   - ~~Bugfix: Obstacles nicht verschiebbar~~ 
 - Moritz:
   - Navmeshes
