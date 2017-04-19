@@ -11,12 +11,18 @@
   - PrioVR
   - Sounds  
 - Oli:
-  - Models
+  - Models:
+    - Pulse-Gun Griff fixen
+    - Blaster einfacher zum zielen machen
+    - Master-Auge
+    - alle Gegner: Pistol-Grunts, Explodier-Grunts, Heavy, Turret
+    - Obstacles: Hacker-Terminal, Firewall, Säge
+    - Portal-Rahmen (Eingang/Ausgang)
   - Gestenerkennung  
 - Peter:
   - ~~bessere Non-VR-Steuerung~~
   - Master GUI
-  - Bugfix: Grid pusht Gegner hoch
+  - ~~Bugfix: Grid pusht Gegner hoch~~
   - ~~Bugfix: Obstacles nur vor der Plattform platzierbar~~
   - ~~Bugfix: Obstacles nicht verschiebbar~~ 
 - Moritz:
@@ -24,17 +30,17 @@
   - neue & verbesserte Enemies
   - Video  
 - Lukas:
-  - coole Laser
-  - Neon-Grid-Effekt
+  - ~~coole Laser~~
+  - ~~Neon-Grid-Effekt~~
   - Level Progression
   - Skill tree
 
 
 ## Entscheidungen
 
-- Wände oder nicht?
-- Weiß oder schwarz?
-- Sein oder nicht sein?
+- Wände oder nicht? --> nicht, unendliches (andersfarbiges/graues) Grid außerhalb vom aktiven Grid; evtl. unsichtbare Wände, die à la Vive-Begrenzung nur dann sichtbar werden, wenn ein Gegner dagegenfliegt
+- Weiß oder schwarz? --> schwarz
+- Sein oder nicht sein? --> nicht sein!
 
 
 ## Tasks
@@ -57,6 +63,7 @@
   - Firewall
   - Fragmentation-Saw
 - Master: mehr Enemies
+  - Explodier-Viech: fliegend (fliegt überhalb der 2 Blöcke auf Plattform zu, droppt sich dann auf den Boden und explodiert)
   - Sniper
   - Heavy (viel Health, niedrige Feuerrate, langsame Projectiles, "Rocket Launcher")
   - Fähigkeit: evtl. "Orbital Strike" oder so
