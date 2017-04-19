@@ -15,7 +15,7 @@
     - Pulse-Gun Griff fixen
     - Blaster einfacher zum zielen machen
     - Master-Auge
-    - alle Gegner: Pistol-Grunts, Explodier-Grunts, Heavy, Turret
+    - alle Gegner: Pistol-Grunts, Explodier-Grunts, Heavy, Turret, Sniper
     - Obstacles: Hacker-Terminal, Firewall, Säge
     - Portal-Rahmen (Eingang/Ausgang)
   - Gestenerkennung  
@@ -24,7 +24,8 @@
   - Master GUI
   - ~~Bugfix: Grid pusht Gegner hoch~~
   - ~~Bugfix: Obstacles nur vor der Plattform platzierbar~~
-  - ~~Bugfix: Obstacles nicht verschiebbar~~ 
+  - ~~Bugfix: Obstacles nicht verschiebbar~~
+  - Sniper
 - Moritz:
   - Navmeshes
   - neue & verbesserte Enemies
@@ -32,6 +33,7 @@
 - Lukas:
   - ~~coole Laser~~
   - ~~Neon-Grid-Effekt~~
+  - Portal-Effekt
   - Level Progression
   - Skill tree
 
@@ -39,6 +41,7 @@
 ## Entscheidungen
 
 - Wände oder nicht? --> nicht, unendliches (andersfarbiges/graues) Grid außerhalb vom aktiven Grid; evtl. unsichtbare Wände, die à la Vive-Begrenzung nur dann sichtbar werden, wenn ein Gegner dagegenfliegt
+  - der Eingang/Ausgang ist durch eine Art Portal/Stargate/Dings begrenzt, durch das man in einen kleinen schwarzen Raum fährt für das Upgrade; währenddessen dematerialisiert sich die Welt hinter einem
 - Weiß oder schwarz? --> schwarz
 - Sein oder nicht sein? --> nicht sein!
 
