@@ -6,7 +6,8 @@
 ## Rollenverteilung
 
 - Jeff
-  - Level-Generator  
+  - ~~Level-Generator~~
+  - Grid in die Unendlichkeit (als Plane mit Tiled Texture)
   - "Skill" tree master
   - Hauptmenü
   - Spiel pausieren
