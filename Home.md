@@ -55,7 +55,7 @@
   - Booby Traps (aka Minen, Brustfallen)
 - Master: Obstacles
   - Firewall
-  - Defragmentation-Saw
+  - Fragmentation-Saw
 - Master: mehr Enemies
   - Sniper
   - Heavy (viel Health, niedrige Feuerrate, langsame Projectiles, "Rocket Launcher")
