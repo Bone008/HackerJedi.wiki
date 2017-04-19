@@ -56,7 +56,8 @@
   - Gatling
   - Mass lift
   - Railgun
-- Hacker sonstige Abilities
+- Powerups, die in der Welt spawnen (für Consumables und z.B. Health Packs) <-- können vom Hacker eingesammelt werden, indem er sie abschießt
+- Hacker Consumables (aufhebbar durch Powerups)
   - Grenades
   - Booby Traps (aka Minen, Brustfallen)
 - Master: Obstacles
