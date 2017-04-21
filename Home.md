@@ -29,7 +29,7 @@
   - ~~Bugfix: Grid pusht Gegner hoch~~
   - ~~Bugfix: Obstacles nur vor der Plattform platzierbar~~
   - ~~Bugfix: Obstacles nicht verschiebbar~~
-  - Sniper
+  - ~~Sniper~~
 - Moritz:
   - ~~Navmeshes~~
   - Enemy-KI-Bugs fixen
