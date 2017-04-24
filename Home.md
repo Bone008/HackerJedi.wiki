@@ -73,10 +73,10 @@
   - Grenades
   - Booby Traps (aka Minen, Brustfallen)
 - Master: Obstacles
-  - Firewall
+  - ~~Firewall~~
   - Fragmentation-Saw
 - Master: mehr Enemies
-  - Explodier-Viech: fliegend (fliegt überhalb der 2 Blöcke auf Plattform zu, droppt sich dann auf den Boden und explodiert)
+  - ~~Explodier-Viech: fliegend (fliegt überhalb der 2 Blöcke auf Plattform zu, droppt sich dann auf den Boden und explodiert)~~
   - Sniper
   - Heavy (viel Health, niedrige Feuerrate, langsame Projectiles, "Rocket Launcher")
      - evtl. mit Schild (der teilweise Schaden absorbiert)
