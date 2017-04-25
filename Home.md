@@ -18,8 +18,8 @@
   - Models:
     - Pulse-Gun Griff fixen
     - Blaster einfacher zum zielen machen
-    - Master-Auge
-    - alle Gegner: Pistol-Grunts, Explodier-Grunts, Heavy, Turret, Sniper
+    - ~~Master-Auge~~
+    - alle Gegner: ~~Pistol-Grunts~~, Explodier-Grunts, Heavy, Turret, Sniper
     - Obstacles: Hacker-Terminal, Firewall, Säge
     - Portal-Rahmen (Eingang/Ausgang)
   - Gestenerkennung  
