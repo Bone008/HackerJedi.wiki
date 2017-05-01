@@ -9,6 +9,7 @@ Notice that the cursor is locked and invisible in hacker perspective. To get the
 - <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> to move on the platform
 - Mouse to look around
 - Left/right click to shoot left/right gun
+- <kbd>shift</kbd> + Left/right click to use "grip" button instead of trigger button
 
 ## Hand-Control
 - Switch with <kbd>q</kbd>/<kbd>e</kbd> to left/right hand
