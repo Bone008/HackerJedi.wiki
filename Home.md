@@ -40,8 +40,8 @@
   - ~~coole Laser~~
   - ~~Neon-Grid-Effekt~~
   - Throwable verbessern
-  - Portal-Effekt
-  - Level Progression
+  - ~~Portal-Effekt~~
+  - ~~Level Progression~~
   - Skill tree
 
 
