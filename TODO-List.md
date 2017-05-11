@@ -20,6 +20,7 @@ Balancing:
 Quality of Life:
 - Turret automatic fire
 - Master: besser sichtbar, wenn Auge Schaden nimmt
+	- Oder auch eine Panzerung, die der Master vor sich öffnen/schließen kann, mit der er dann aber auch nichts sieht
 - reliability von Ability Selection verbessern (größere hitboxes, evtl nur mit touch)
 - accidental pause fixen
 
