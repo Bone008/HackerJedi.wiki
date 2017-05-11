@@ -23,7 +23,7 @@ Quality of Life:
 	- Oder auch eine Panzerung, die der Master vor sich öffnen/schließen kann, mit der er dann aber auch nichts sieht
 - reliability von Ability Selection verbessern (größere hitboxes, evtl nur mit touch)
 - accidental pause fixen
-
+- [cat facts](http://catfacts-api.appspot.com/api/facts) during "signal lost"-screen
 
 Other:
 - final level should be different (big red A.I.-destroying button at the end)
