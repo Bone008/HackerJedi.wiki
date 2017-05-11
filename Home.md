@@ -102,9 +102,9 @@
 ## Nice to have
 
 - Weichen
-- Pause-Modus
+- ~~Pause-Modus~~
 - kreative Hacker-Waffen:
-  - ein Lifesteal-Beam (der dich heilt, während er nem Gegner schadet)
+  - ~~ein Lifesteal-Beam (der dich heilt, während er nem Gegner schadet)~~
   - Kettenblitz (springt auf andere über)
   - Laserschwert (mit Laser reflektieren)
   - Laserbumerang
