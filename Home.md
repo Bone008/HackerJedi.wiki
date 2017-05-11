@@ -15,42 +15,42 @@
 
 - Jeff
   - ~~Level-Generator~~
-  - Grid in die Unendlichkeit (als Plane mit Tiled Texture)
-  - "Skill" tree master
-  - Hauptmenü
-  - Spiel pausieren
-  - Interfaces
+  - ~~Grid in die Unendlichkeit (als Plane mit Tiled Texture)~~
+  - ~~"Skill" tree master~~
+  - ~~Hauptmenü~~
+  - ~~Spiel pausieren~~
+  - ~~Interfaces~~
 - Daniel:
   - PrioVR
-  - Sounds  
+  - ~~Sounds~~
 - Oli:
   - Models:
-    - Pulse-Gun Griff fixen
-    - Blaster einfacher zum zielen machen
+    - ~~Pulse-Gun Griff fixen~~
+    - ~~Blaster einfacher zum zielen machen~~
     - ~~Master-Auge~~
-    - alle Gegner: ~~Pistol-Grunts~~, Explodier-Grunts, Heavy, Turret, Sniper
-    - Obstacles: Hacker-Terminal, Firewall, Säge
+    - alle Gegner: ~~Pistol-Grunts~~, Heavy
+    - Obstacles: Firewall, ~~Säge~~
     - Portal-Rahmen (Eingang/Ausgang)
-  - Gestenerkennung  
+  - ~~Gestenerkennung~~  
 - Peter:
   - ~~bessere Non-VR-Steuerung~~
-  - Master GUI
+  - ~~Master GUI~~
   - ~~Bugfix: Grid pusht Gegner hoch~~
   - ~~Bugfix: Obstacles nur vor der Plattform platzierbar~~
   - ~~Bugfix: Obstacles nicht verschiebbar~~
-  - Sniper
+  - ~~Sniper~~
 - Moritz:
   - ~~Navmeshes~~
-  - Enemy-KI-Bugs fixen
-  - "Technical difficulties" Video
-  - Video
+  - ~~Enemy-KI-Bugs fixen~~
+  - ~~"Technical difficulties" Video~~
+  - ~~Video~~
 - Lukas:
   - ~~coole Laser~~
   - ~~Neon-Grid-Effekt~~
-  - Throwable verbessern
+  - ~~Throwable verbessern~~
   - ~~Portal-Effekt~~
   - ~~Level Progression~~
-  - Skill tree
+  - ~~Skill tree~~
 
 
 ## Entscheidungen
